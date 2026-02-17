@@ -62,6 +62,7 @@ const Footer = () => {
           <p className="text-primary-foreground/30 text-xs">
             © 2026 Real Madrid C.F. All rights reserved. This is a fan-made website.
           </p>
+          <p className="text-primary-foreground/30 text-xs">Made by Saidbek</p>
           <div className="flex items-center gap-6">
             {["Privacy", "Terms", "Cookies", "Contact"].map((link) => (
               <a key={link} href="#" className="text-primary-foreground/30 text-xs hover:text-accent transition-colors">
